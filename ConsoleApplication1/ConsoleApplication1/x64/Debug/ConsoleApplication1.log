@@ -1,0 +1,16 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\Admin\Desktop\hometask41\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(74,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+      C:\Users\Admin\Desktop\hometask41\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(74,19):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\Admin\Desktop\hometask41\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(151,17):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "Matrix<int>"
+          C:\Users\Admin\Desktop\hometask41\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(73,10):
+          во время компиляции функции-члена класс шаблон "void Matrix<int>::randomFill(T,T)"
+          with
+          [
+              T=int
+          ]
+              C:\Users\Admin\Desktop\hometask41\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(152,17):
+              см. первую ссылку на "Matrix<int>::randomFill" в "main"
+  
+  ConsoleApplication1.vcxproj -> C:\Users\Admin\Desktop\hometask41\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
